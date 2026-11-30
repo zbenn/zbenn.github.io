@@ -1,0 +1,327 @@
+{
+  "name": "Ben Chi",
+  "nameChinese": "池奔",
+  "siteUrl": "https://zbenn.github.io/",
+  "affiliation": "Zhejiang University",
+  "affiliationZh": "浙江大学",
+  "affiliationUrl": "https://www.zju.edu.cn/english/",
+  "role": "Master’s student in Transportation",
+  "roleZh": "交通运输专业硕士研究生",
+  "email": "chiben@zju.edu.cn",
+  "scholarUrl": "https://scholar.google.com/citations?user=EvDI6w4AAAAJ&hl=en",
+  "githubUrl": "",
+  "cvUrl": "",
+  "photo": "assets/photo.png",
+  "iconCrop": {"left": 0.247, "top": 0.062, "size": 0.49},
+  "photoAlt": "A hand-drawn illustration of Ben Chi",
+  "photoAltZh": "池奔的手绘头像",
+  "bio": [
+    "I’m Ben Chi (池奔), and my research at Zhejiang University connects generative modeling with transportation and human mobility. I’m interested in how AI can improve transportation systems and how residents choose when, where, and how to travel in daily life."
+  ],
+  "bioZh": [
+    "我是浙江大学的池奔（Ben Chi），研究生成式模型与交通出行的交叉问题。我关注人工智能在交通系统中的应用，也关注居民在日常生活中如何选择出行时间、目的地和交通方式。"
+  ],
+  "research": [
+    {"title": "Generative models", "titleZh": "生成式模型", "description": "Using large language models and generative agents to model mobility and predict people’s next stops.", "descriptionZh": "用大语言模型和生成式智能体刻画出行轨迹，预测人们的下一站。"},
+    {"title": "AI for transportation", "titleZh": "交通人工智能", "description": "Forecasting travel demand and studying which patterns of ride-hailing demand transfer across cities.", "descriptionZh": "用人工智能预测交通需求，研究不同城市可以共享哪些网约车需求规律。"},
+    {"title": "Travel behavior", "titleZh": "居民出行行为", "description": "Understanding how residents choose destinations, departure times, and modes of travel.", "descriptionZh": "研究居民如何决定去哪里、何时出发，以及选择哪种交通方式。"}
+  ],
+  "news": [
+    {
+      "date": "2026-11-03",
+      "text": "Our team placed **6th** in the HuMob Challenge 2026. We presented our study of travel after the Noto Peninsula earthquake at the 4th ACM SIGSPATIAL International Workshop on Human Mobility Prediction in Riverside, California. I was a **co-first author** (listed first).",
+      "textZh": "我们在 HuMob Challenge 2026 中获得**第六名**，并在美国加州里弗赛德举行的第四届 ACM SIGSPATIAL 人类移动预测研讨会上报告了能登半岛地震后的出行恢复研究。我是**共同第一作者，署名第一**。",
+      "url": "https://takayabe0505.github.io/humob-2026/#workshop",
+      "linkText": "Rankings and program", "linkTextZh": "榜单与议程"
+    },
+    {
+      "date": "2026-08",
+      "text": "**Transportation Research Part A** accepted our paper on zero-shot forecasting of ride-hailing demand across cities. It appeared in the November 2026 issue.",
+      "textZh": "我们关于跨城市网约车需求零样本预测的论文被 **Transportation Research Part A** 录用，随后刊登于 2026 年 11 月刊。",
+      "url": "https://doi.org/10.1016/j.tra.2026.105233",
+      "linkText": "Paper", "linkTextZh": "论文"
+    },
+    {
+      "date": "2026-03-26",
+      "text": "**Transportation Research Part C** accepted our paper on multi-step location prediction using knowledge distilled from large language models. It was published online on April 2.",
+      "textZh": "我们利用大语言模型知识蒸馏进行多步位置预测的论文被 **Transportation Research Part C** 录用，4 月 2 日在线发表。",
+      "url": "https://doi.org/10.1016/j.trc.2026.105668",
+      "linkText": "Paper", "linkTextZh": "论文"
+    },
+    {
+      "date": "2026-01-08",
+      "text": "**The Innovation Informatics** accepted our commentary on using generative agents to study human mobility. It was published online on January 19.",
+      "textZh": "我们关于如何用生成式智能体研究人群出行的评论文章被 **The Innovation Informatics** 录用，1 月 19 日在线发表。",
+      "url": "https://doi.org/10.59717/j.xinn-inform.2026.100020",
+      "linkText": "Commentary", "linkTextZh": "文章"
+    },
+    {
+      "date": "2025-01-12",
+      "text": "**Frontiers of Engineering Management** (now **ENGINEERING Management**) accepted our paper on large language models for urban mobility. It was published online on February 24.",
+      "textZh": "我们关于大语言模型在智慧城市出行中应用的论文被 **Frontiers of Engineering Management**（现刊名 **ENGINEERING Management**）录用，2 月 24 日在线发表。",
+      "url": "https://doi.org/10.1007/s42524-025-4213-0",
+      "linkText": "Paper", "linkTextZh": "论文"
+    },
+    {
+      "date": "2024-12-23",
+      "text": "**IEEE Transactions on Computational Social Systems** accepted our paper on interactive next-location prediction with large language models. Yong Chen and I contributed equally as co-first authors. The paper appeared in the October 2025 issue.",
+      "textZh": "我们关于大语言模型驱动的交互式下一位置预测的论文被 **IEEE Transactions on Computational Social Systems** 录用。我与 Yong Chen 为共同第一作者，论文后刊登于 2025 年 10 月刊。",
+      "url": "https://doi.org/10.1109/TCSS.2024.3522965",
+      "linkText": "Paper", "linkTextZh": "论文"
+    }
+  ],
+  "education": [
+    {
+      "date": "2024–present", "dateZh": "2024 年至今",
+      "text": "Master’s student in Transportation, Zhejiang University. I plan to transfer to the PhD program in March 2027.",
+      "textZh": "浙江大学交通运输专业硕士在读，拟于 2027 年 3 月转入博士阶段。",
+      "mentors": [
+        {"role": "Principal advisor", "roleZh": "主导师", "name": "Xiqun (Michael) Chen", "nameZh": "陈喜群", "url": "https://person.zju.edu.cn/xiqun"},
+        {"role": "Day-to-day advisor", "roleZh": "日常指导", "name": "Zhanhong Cheng", "nameZh": "程展鸿", "url": "https://chengzhanhong.github.io/"}
+      ]
+    },
+    {
+      "date": "2020–2024",
+      "text": "Bachelor’s degree in Transportation, Southwest Jiaotong University (Mao Yisheng Class).",
+      "textZh": "西南交通大学交通运输专业（茅以升班）学士。",
+      "mentors": [
+        {"role": "Undergraduate advisor", "roleZh": "本科导师", "name": "Ke Han", "nameZh": "韩科", "url": "https://faculty.swjtu.edu.cn/hanke/zh_CN/index.htm"}
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "date": "May 2025–May 2026", "dateZh": "2025 年 5 月至 2026 年 5 月",
+      "text": "Development of a human mobility prediction system using large language models. Principal Investigator (PI), Zhejiang Xinmiao Talent Program (student technology transfer track).",
+      "textZh": "基于大语言模型的人类移动预测系统研发。浙江省新苗人才计划（大学生科技成果推广项目），项目负责人（PI）。"
+    }
+  ],
+  "internships": [
+    {
+      "date": "Sep–Dec 2025", "dateZh": "2025 年 9–12 月",
+      "text": "LLM algorithm intern, Zhejiang Supcon Information. Used multimodal models to identify safety hazards in metro systems.",
+      "textZh": "浙江中控信息产业股份有限公司，大模型算法实习生，研究地铁危险场景识别。",
+      "mentors": [
+        {"role": "Internship mentor", "roleZh": "实习导师", "name": "Yashu Kang", "nameZh": "康亚舒", "url": "https://www.linkedin.com/in/yashukang/?locale=zh-cn"}
+      ]
+    },
+    {
+      "date": "Jul–Aug 2025", "dateZh": "2025 年 7–8 月",
+      "text": "Traffic management intern, Hangzhou Traffic Police. I analyzed cross-river traffic for the Qianjiang Third Bridge closure and helped establish a joint training base with Zhejiang University’s Institute of Intelligent Transportation Systems (College of Civil Engineering and Architecture).",
+      "textZh": "在杭州市交警支队秩序处实习，参与钱江三桥断流期间的过江交通分析，并促成杭州交警与浙江大学建筑工程学院智能交通研究所共建联合实践基地。",
+      "url": "https://mp.weixin.qq.com/s/iWfFNOB0s5kmzTnN9A1sbA",
+      "linkText": "Partnership announcement", "linkTextZh": "合作报道"
+    }
+  ],
+  "awards": [
+    {
+      "date": "2026",
+      "text": "National Scholarship for Graduate Students",
+      "textZh": "研究生国家奖学金"
+    },
+    {
+      "date": "2026-08",
+      "text": "Best Paper Award, International Symposium on Computational Transportation Science (CTS)",
+      "textZh": "计算交通科学国际研讨会（CTS）最佳论文奖"
+    },
+    {
+      "date": "2026",
+      "text": "Outstanding Innovation Award for Professional Degree Graduate Students, Zhejiang University",
+      "textZh": "浙江大学专业学位研究生优秀创新成果"
+    },
+    {
+      "date": "2025",
+      "text": "National Scholarship for Graduate Students",
+      "textZh": "研究生国家奖学金"
+    },
+    {
+      "date": "2025-11",
+      "text": "National Second Prize, Huawei Cup China Graduate Mathematical Contest in Modeling",
+      "textZh": "“华为杯”中国研究生数学建模竞赛全国二等奖"
+    },
+    {
+      "date": "2025-05",
+      "text": "National First Prize, Cattle Elite Challenge, China Graduate Rural Revitalization and Agricultural Innovation Competition",
+      "textZh": "中国研究生乡村振兴科技强农+创新大赛“牛精英”挑战赛全国一等奖"
+    },
+    {
+      "date": "2024-11",
+      "text": "National Second Prize, Huawei Cup China Graduate Mathematical Contest in Modeling",
+      "textZh": "“华为杯”中国研究生数学建模竞赛全国二等奖"
+    },
+    {
+      "date": "2024",
+      "text": "Top 100 Undergraduate Theses and Design Projects, Southwest Jiaotong University",
+      "textZh": "西南交通大学“百篇优秀本科毕业论文（设计）”"
+    },
+    {
+      "date": "2023-08",
+      "text": "National Second Prize, China Collegiate Computer Design Competition",
+      "textZh": "中国大学生计算机设计大赛全国二等奖"
+    },
+    {
+      "date": "2023-05",
+      "text": "National First Prize, National College Student Market Research and Analysis Competition",
+      "textZh": "全国大学生市场调查与分析大赛全国一等奖"
+    },
+    {
+      "date": "2023-05",
+      "text": "National Second Prize, MathorCup Mathematical Modeling Challenge",
+      "textZh": "MathorCup 大学生数学建模挑战赛全国二等奖"
+    },
+    {
+      "date": "2023-05",
+      "text": "National Third Prize, National College Student Competition in Transportation Science and Technology",
+      "textZh": "全国大学生交通科技大赛全国三等奖"
+    },
+    {
+      "date": "2023",
+      "text": "First-Class Scholarship, Southwest Jiaotong University",
+      "textZh": "西南交通大学一等奖学金"
+    },
+    {
+      "date": "2022",
+      "text": "National Scholarship for Undergraduate Students",
+      "textZh": "本科生国家奖学金"
+    },
+    {
+      "date": "2022-11",
+      "text": "Provincial First Prize, China Undergraduate Mathematical Contest in Modeling",
+      "textZh": "“高教社杯”全国大学生数学建模竞赛省级一等奖"
+    },
+    {
+      "date": "2022",
+      "text": "National Second Prize, Huashu Cup Undergraduate Mathematical Modeling Competition",
+      "textZh": "“华数杯”全国大学生数学建模竞赛全国二等奖"
+    },
+    {
+      "date": "2021",
+      "text": "Provincial Third Prize, Chinese Mathematics Competitions for College Students",
+      "textZh": "全国大学生数学竞赛省级三等奖"
+    },
+    {
+      "date": "2021",
+      "text": "Provincial Third Prize, China Undergraduate Mathematical Contest in Modeling",
+      "textZh": "全国大学生数学建模竞赛省级三等奖"
+    }
+  ],
+  "service": [
+    {
+      "text": "Journal reviewer", "textZh": "期刊审稿人",
+      "links": [
+        {"label": "Computers & Electrical Engineering", "url": "https://www.sciencedirect.com/journal/computers-and-electrical-engineering"},
+        {"label": "The Journal of Supercomputing", "url": "https://link.springer.com/journal/11227"},
+        {"label": "Discover Computing", "url": "https://link.springer.com/journal/10791"},
+        {"label": "Knowledge and Information Systems", "url": "https://link.springer.com/journal/10115"}
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "title": "A Multi-Step location prediction model based on large language model knowledge distillation and experts integration",
+      "titleZh": "基于大语言模型知识蒸馏与专家集成的多步位置预测模型",
+      "authors": "B. Chi, Y. Chen, C. Li, S. Xu, Y. Zhang, X. M. Chen",
+      "venue": "Transportation Research Part C: Emerging Technologies",
+      "venueShort": "TR-C",
+      "details": "188, 105668",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&user=EvDI6w4AAAAJ&citation_for_view=EvDI6w4AAAAJ:2osOgNQ5qMEC&hl=en"
+    },
+    {
+      "title": "Zero-shot cross-city ride-hailing demand prediction leveraging transferable urban spatiotemporal dynamics",
+      "titleZh": "利用可迁移的城市时空规律实现跨城市网约车需求的零样本预测",
+      "authors": "B. Chi, H. Xu, X. M. Chen",
+      "venue": "Transportation Research Part A: Policy and Practice",
+      "venueShort": "TR-A",
+      "details": "213, 105233",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&user=EvDI6w4AAAAJ&citation_for_view=EvDI6w4AAAAJ:qjMakFHDy7sC&hl=en"
+    },
+    {
+      "title": "Generative agents empowering human mobility computing",
+      "titleZh": "生成式智能体在人群移动计算中的应用",
+      "authors": "B. Chi, C. Li, S. Xu, Y. Chen, X. M. Chen",
+      "venue": "The Innovation Informatics",
+      "venueShort": "Innov. Inform.",
+      "details": "2 (1), 100020",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&user=EvDI6w4AAAAJ&citation_for_view=EvDI6w4AAAAJ:9yKSN-GCB0IC&hl=en"
+    },
+    {
+      "title": "Multi-UAV cooperative path planning method for inspection of spatiotemporal risk points in urban traffic",
+      "titleZh": "面向城市交通时空风险点巡检的多无人机协同路径规划方法",
+      "language": "zh-CN",
+      "authors": "X. Yang, Z. Wang, Z. Zhang, C. Mu, B. Chi, X. Chen",
+      "authorsZh": "杨昕玥、王喆冰、张泽轩、穆灿博、池奔、陈喜群",
+      "venue": "Journal of Transportation Engineering and Information",
+      "venueZh": "交通运输工程与信息学报",
+      "venueShort": "JTEI",
+      "details": "Published online Nov 10, 2026 (in Chinese)",
+      "detailsZh": "2026 年 11 月 10 日网络发表",
+      "year": 2026,
+      "url": "https://jtgc.cbpt.cnki.net/portal/journal/portal/client/paper/b78a4266cc14a14fa2bf518dd4a292f6"
+    },
+    {
+      "title": "A lightweight method and system for next-location prediction using zero-shot, two-stage dynamic weighted ranking",
+      "titleZh": "一种零样本双阶段动态加权排序的轻量化下一位置预测方法及系统",
+      "language": "zh-CN",
+      "authors": "B. Chi, C. Li, S. Xu, Y. Chen, X. Chen, X. Chen, F. Chen, Z. Zhu, Y. Xia",
+      "authorsZh": "池奔、李传家、许书洋、陈勇、陈欣然、陈喜群、陈发动、朱政、夏英集",
+      "kind": "patent",
+      "venue": "Chinese invention patent", "venueZh": "中国发明专利",
+      "venueShort": "Patent", "venueShortZh": "专利",
+      "details": "CN121615092B · Granted Apr 17, 2026",
+      "detailsZh": "CN121615092B · 2026 年 4 月 17 日授权",
+      "year": 2026,
+      "url": "https://patents.google.com/patent/CN121615092B/zh"
+    },
+    {
+      "title": "Toward interactive next location prediction driven by large language models",
+      "titleZh": "面向大语言模型驱动的交互式下一位置预测",
+      "authors": "Y. Chen, B. Chi, C. Li, Y. Zhang, C. Liao, X. Chen, N. Xie",
+      "coFirstAuthors": ["Y. Chen", "B. Chi"],
+      "venue": "IEEE Transactions on Computational Social Systems",
+      "venueShort": "IEEE TCSS",
+      "details": "12 (5), 2696–2712",
+      "year": 2025,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&user=EvDI6w4AAAAJ&citation_for_view=EvDI6w4AAAAJ:u5HHmVD_uO8C&hl=en"
+    },
+    {
+      "title": "Large language model empowered smart city mobility",
+      "titleZh": "大语言模型在智慧城市出行中的应用",
+      "authors": "Y. Chen, H. Zhang, C. Li, B. Chi, X. Chen, J. Wu",
+      "venue": "Frontiers of Engineering Management (now ENGINEERING Management)",
+      "venueZh": "Frontiers of Engineering Management（现刊名 ENGINEERING Management）",
+      "venueShort": "EM",
+      "details": "12 (1), 201–207",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s42524-025-4213-0"
+    },
+    {
+      "title": "Method and system for robust estimation of road network traffic flows from checkpoint license plate data",
+      "titleZh": "基于卡口车牌数据的路网交通流量鲁棒计算方法及系统",
+      "language": "zh-CN",
+      "authors": "K. Han, B. Chi, X. Liu, L. Yu, Y. Liu, X. Deng, X. Wang, S. Dong",
+      "authorsZh": "韩科、池奔、刘欣豪、喻磊、刘依民、邓修垸、王显龙、董施慧",
+      "kind": "patent",
+      "venue": "Chinese invention patent", "venueZh": "中国发明专利",
+      "venueShort": "Patent", "venueShortZh": "专利",
+      "details": "CN116386336B · Granted Aug 8, 2023",
+      "detailsZh": "CN116386336B · 2023 年 8 月 8 日授权",
+      "year": 2023,
+      "url": "https://patents.google.com/patent/CN116386336B/zh"
+    },
+    {
+      "title": "Revealing Urban Mobility Inertia of Crowd Dispersal After Large-Scale Events",
+      "titleZh": "从大型活动后的人群疏散看城市出行惯性",
+      "authors": "C. Li, B. Chi, C. Liao, X. Chen, J. Li, Y. Chen, S. Xu, W. Zhang, S. Jia, Z. Cheng, L. Li, M. Li, Z. Yang, Z. Dong, Y. Su, Z.-Y. Gao",
+      "venue": "SSRN",
+      "venueShort": "SSRN",
+      "details": "Working paper",
+      "detailsZh": "工作论文",
+      "kind": "working-paper",
+      "year": null,
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7485300"
+    }
+  ]
+}

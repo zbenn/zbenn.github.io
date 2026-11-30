@@ -1,0 +1,15 @@
+/* Selected automatically by the media query or explicitly by the theme switch. */
+:root {
+  color-scheme: dark;
+  --paper: #13151b;
+  --ink: #f0f2f7;
+  --text: #d8dce6;
+  --muted: #b4bac9;
+  --rule: #343a49;
+  --soft: #212633;
+  --accent: #a4baff;
+  --accent-bg: #a4baff;
+  --patent-bg: #a1d9c7;
+  --on-accent: #111c3c;
+  --accent-soft: #263252;
+}
