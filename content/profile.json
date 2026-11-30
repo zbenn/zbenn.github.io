@@ -115,28 +115,22 @@
   ],
   "awards": [
     {
-      "date": "2026",
+      "date": "2026-10", "dateBasis": "nomination",
       "category": "award", "selected": true,
-      "text": "National Scholarship (Top 1%), Zhejiang University",
-      "textZh": "国家奖学金（前 1%），浙江大学"
+      "text": "National Scholarship (Top <1%), Zhejiang University",
+      "textZh": "国家奖学金（<1%），浙江大学"
     },
     {
       "date": "2026-09",
-      "category": "honor", "selected": true,
+      "category": "honor",
       "text": "Outstanding Innovation Achievement for Professional Degree Graduate Students, Zhejiang University",
       "textZh": "浙江大学专业学位研究生优秀创新成果"
     },
     {
       "date": "2026-08",
-      "category": "award", "selected": true,
+      "category": "award",
       "text": "Best Paper Award, International Symposium on Computational Transportation Science (CTS)",
       "textZh": "计算交通科学国际研讨会（CTS）最佳论文奖"
-    },
-    {
-      "date": "2025",
-      "category": "award", "selected": true,
-      "text": "National Scholarship (Top 1%), Zhejiang University",
-      "textZh": "国家奖学金（前 1%），浙江大学"
     },
     {
       "date": "2025-11",
@@ -145,8 +139,14 @@
       "textZh": "“华为杯”中国研究生数学建模竞赛全国二等奖"
     },
     {
+      "date": "2025-10", "dateBasis": "nomination",
+      "category": "award", "selected": true,
+      "text": "National Scholarship (Top <1%), Zhejiang University",
+      "textZh": "国家奖学金（<1%），浙江大学"
+    },
+    {
       "date": "2025-05",
-      "category": "competition", "selected": true,
+      "category": "competition",
       "text": "National First Prize, Cattle Elite Challenge, China Graduate Rural Revitalization and Agricultural Innovation Competition",
       "textZh": "中国研究生乡村振兴科技强农+创新大赛“牛精英”挑战赛全国一等奖"
     },
@@ -157,10 +157,22 @@
       "textZh": "“华为杯”中国研究生数学建模竞赛全国二等奖"
     },
     {
-      "date": "2024",
+      "date": "2024-06",
+      "category": "honor", "selected": true,
+      "text": "Tangchen Medal (Top <1%), the highest student honor of Mao Yisheng Honors College, Southwest Jiaotong University",
+      "textZh": "唐臣奖章（<1%），西南交通大学茅以升学院最高荣誉"
+    },
+    {
+      "date": "2024-06",
       "category": "honor",
       "text": "Top 100 Undergraduate Theses and Design Projects, Southwest Jiaotong University",
       "textZh": "西南交通大学“百篇优秀本科毕业论文（设计）”"
+    },
+    {
+      "date": "2023-11", "dateBasis": "nomination",
+      "category": "award",
+      "text": "First-Class Scholarship, Southwest Jiaotong University",
+      "textZh": "西南交通大学一等奖学金"
     },
     {
       "date": "2023-08",
@@ -187,16 +199,10 @@
       "textZh": "全国大学生交通科技大赛全国三等奖"
     },
     {
-      "date": "2023",
-      "category": "award",
-      "text": "First-Class Scholarship, Southwest Jiaotong University",
-      "textZh": "西南交通大学一等奖学金"
-    },
-    {
-      "date": "2022",
+      "date": "2022-12",
       "category": "award", "selected": true,
-      "text": "National Scholarship (Top 1%), Southwest Jiaotong University",
-      "textZh": "国家奖学金（前 1%），西南交通大学"
+      "text": "National Scholarship (Top <1%), Southwest Jiaotong University",
+      "textZh": "国家奖学金（<1%），西南交通大学"
     },
     {
       "date": "2022-11",
@@ -205,19 +211,19 @@
       "textZh": "“高教社杯”全国大学生数学建模竞赛省级一等奖"
     },
     {
-      "date": "2022",
+      "date": "2022-08",
       "category": "competition",
       "text": "National Second Prize, Huashu Cup Undergraduate Mathematical Modeling Competition",
       "textZh": "“华数杯”全国大学生数学建模竞赛全国二等奖"
     },
     {
-      "date": "2021",
+      "date": "2021-12",
       "category": "competition",
       "text": "Provincial Third Prize, Chinese Mathematics Competitions for College Students",
       "textZh": "全国大学生数学竞赛省级三等奖"
     },
     {
-      "date": "2021",
+      "date": "2021-09",
       "category": "competition",
       "text": "Provincial Third Prize, China Undergraduate Mathematical Contest in Modeling",
       "textZh": "全国大学生数学建模竞赛省级三等奖"
