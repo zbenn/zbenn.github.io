@@ -125,7 +125,6 @@ html[lang="zh-CN"] .section > h2 { letter-spacing: .025em; }
 #awards .timeline { list-style: none; padding: 0; }
 #awards .timeline li { display: grid; grid-template-columns: 5.8rem minmax(0, 1fr); column-gap: .7rem; align-items: baseline; }
 #awards .entry-date { margin: 0; white-space: nowrap; }
-.award-date-note { margin-top: .55rem; color: var(--muted); font-size: .82rem; }
 .award-filter { display: flex; width: fit-content; gap: .18rem; margin: 0 0 .65rem; padding: 0; border: 0; }
 .award-filter label { position: relative; cursor: pointer; }
 .award-filter label > span { display: block; padding: .15rem .55rem; border-radius: .22rem; color: var(--muted); font-size: .875rem; }

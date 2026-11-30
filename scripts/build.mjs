@@ -159,9 +159,9 @@ function entryText(entry, format = esc) {
 
 // Keep news as plain text with optional emphasis. Source links live in their own field.
 const emphasis = new MarkdownIt('zero').enable('emphasis');
-function entryDate(value, valueZh, marker = '') {
+function entryDate(value, valueZh, format = 'localized') {
   if (!value) return '';
-  const plain = `<span class="entry-date">${copy(value, valueZh)}${marker}</span>`;
+  const plain = `<span class="entry-date">${copy(value, valueZh)}</span>`;
   const parts = /^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(value);
   if (!parts) return plain;
   const [, year, month, day] = parts;
@@ -169,8 +169,10 @@ function entryDate(value, valueZh, marker = '') {
   const date = new Date(`${iso}T00:00:00Z`);
   if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== iso) return plain;
   const options = { year: 'numeric', month: month ? 'short' : undefined, day: day ? 'numeric' : undefined, timeZone: 'UTC' };
-  const label = copy(date.toLocaleDateString('en-US', options), valueZh || date.toLocaleDateString('zh-CN', options));
-  return `<time class="entry-date" datetime="${value}">${label}${marker}</time>`;
+  const label = format === 'year-month'
+    ? value.slice(0, 7)
+    : copy(date.toLocaleDateString('en-US', options), valueZh || date.toLocaleDateString('zh-CN', options));
+  return `<time class="entry-date" datetime="${value}">${label}</time>`;
 }
 
 function newsList(entries) {
@@ -192,12 +194,10 @@ function awardsList(entries) {
     const category = entry.category ?? 'award';
     if (!Object.hasOwn(awardCategories, category)) throw new Error(`Unknown award category: ${category}`);
     const badge = `<span class="award-badge ${category}">${copy(...awardCategories[category])}</span>`;
-    const marker = entry.dateBasis === 'nomination' ? '<sup aria-describedby="award-date-note">*</sup>' : '';
-    return `<li${entry.selected ? ' class="selected-award"' : ''}>${entryDate(entry.date, entry.dateZh, marker)}<span>${badge} ${entryText(entry)}</span></li>`;
+    const date = entryDate(entry.date, entry.dateZh, 'year-month');
+    return `<li${entry.selected ? ' class="selected-award"' : ''}>${date}<span>${badge} ${entryText(entry)}</span></li>`;
   });
-  const note = entries.some(entry => entry.dateBasis === 'nomination')
-    ? `<p class="award-date-note" id="award-date-note">* ${copy('Month the scholarship nomination list was published.', '推荐名单公示月份。')}</p>` : '';
-  const list = `<ul class="timeline" id="award-list">${rows.join('\n')}</ul>${note}`;
+  const list = `<ul class="timeline" id="award-list">${rows.join('\n')}</ul>`;
   if (!selectedCount || selectedCount === entries.length) return list;
   return `<fieldset class="award-filter">
     <legend class="sr-only">${copy('Awards to display', '选择展示的奖项')}</legend>

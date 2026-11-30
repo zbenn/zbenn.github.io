@@ -115,7 +115,7 @@
   ],
   "awards": [
     {
-      "date": "2026-10", "dateBasis": "nomination",
+      "date": "2026-10",
       "category": "award", "selected": true,
       "text": "National Scholarship (Top <1%), Zhejiang University",
       "textZh": "国家奖学金（<1%），浙江大学"
@@ -139,7 +139,7 @@
       "textZh": "“华为杯”中国研究生数学建模竞赛全国二等奖"
     },
     {
-      "date": "2025-10", "dateBasis": "nomination",
+      "date": "2025-10",
       "category": "award", "selected": true,
       "text": "National Scholarship (Top <1%), Zhejiang University",
       "textZh": "国家奖学金（<1%），浙江大学"
@@ -169,7 +169,7 @@
       "textZh": "西南交通大学“百篇优秀本科毕业论文（设计）”"
     },
     {
-      "date": "2023-11", "dateBasis": "nomination",
+      "date": "2023-11",
       "category": "award",
       "text": "First-Class Scholarship, Southwest Jiaotong University",
       "textZh": "西南交通大学一等奖学金"
