@@ -180,9 +180,33 @@ function newsList(entries) {
   return `<ul class="news-list">${rows.join('\n')}</ul>`;
 }
 
+const awardCategories = {
+  award: ['Award', '奖励'],
+  honor: ['Honor', '荣誉'],
+  competition: ['Competition', '竞赛获奖']
+};
+
+function awardsList(entries) {
+  const selectedCount = entries.filter(entry => entry.selected).length;
+  const rows = entries.map(entry => {
+    const category = entry.category ?? 'award';
+    if (!Object.hasOwn(awardCategories, category)) throw new Error(`Unknown award category: ${category}`);
+    const badge = `<span class="award-badge ${category}">${copy(...awardCategories[category])}</span>`;
+    return `<li${entry.selected ? ' class="selected-award"' : ''}>${entryDate(entry.date, entry.dateZh)}<span>${badge} ${entryText(entry)}</span></li>`;
+  });
+  const list = `<ul class="timeline" id="award-list">${rows.join('\n')}</ul>`;
+  if (!selectedCount || selectedCount === entries.length) return list;
+  return `<fieldset class="award-filter">
+    <legend class="sr-only">${copy('Awards to display', '选择展示的奖项')}</legend>
+    <label><input class="sr-only" type="radio" name="award-view" value="selected" aria-controls="award-list" checked><span>${copy(`Selected (${selectedCount})`, `精选（${selectedCount}）`)}</span></label>
+    <label><input class="sr-only" type="radio" name="award-view" value="all" aria-controls="award-list"><span>${copy(`All (${entries.length})`, `全部（${entries.length}）`)}</span></label>
+  </fieldset>${list}`;
+}
+
 function timeline(key) {
   const entries = profile[key]?.filter(entry => entry.text?.trim() || entry.textZh?.trim());
   if (!entries?.length) return section(key);
+  if (key === 'awards') return section(key, awardsList(entries));
   if (key === 'news') {
     entries.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
     const recent = newsList(entries.slice(0, 3));
