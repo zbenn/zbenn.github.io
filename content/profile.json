@@ -117,8 +117,8 @@
     {
       "date": "2026",
       "category": "award", "selected": true,
-      "text": "National Scholarship for Graduate Students",
-      "textZh": "研究生国家奖学金"
+      "text": "National Scholarship (Top 1%), Zhejiang University",
+      "textZh": "国家奖学金（前 1%），浙江大学"
     },
     {
       "date": "2026-09",
@@ -135,8 +135,8 @@
     {
       "date": "2025",
       "category": "award", "selected": true,
-      "text": "National Scholarship for Graduate Students",
-      "textZh": "研究生国家奖学金"
+      "text": "National Scholarship (Top 1%), Zhejiang University",
+      "textZh": "国家奖学金（前 1%），浙江大学"
     },
     {
       "date": "2025-11",
@@ -195,8 +195,8 @@
     {
       "date": "2022",
       "category": "award", "selected": true,
-      "text": "National Scholarship for Undergraduate Students",
-      "textZh": "本科生国家奖学金"
+      "text": "National Scholarship (Top 1%), Southwest Jiaotong University",
+      "textZh": "国家奖学金（前 1%），西南交通大学"
     },
     {
       "date": "2022-11",
