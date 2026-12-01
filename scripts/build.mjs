@@ -113,7 +113,7 @@ function authors(paper, names) {
   return names.split(/[,、]/u).map(rawName => {
     const name = rawName.trim();
     const byline = [profile.name, 'B. Chi', chineseName].includes(name) ? `<strong>${esc(name)}</strong>` : esc(name);
-    return byline + (paper.coFirstAuthors?.includes(name) ? '<sup title="Co-first author / 共同第一作者">#</sup>' : '');
+    return byline + (paper.coFirstAuthors?.includes(name) ? '<sup aria-describedby="co-first-note">#</sup>' : '');
   }).join(separator);
 }
 
@@ -123,11 +123,10 @@ function renderPaper(paper) {
     : ['zh', 'en', paper.title];
   const originalTitle = paper.titleZh ? `<p class="original-title" data-copy="${showIn}" lang="${originalLang}">${esc(original)}</p>` : '';
   const resources = [];
-  if (paper.pdf) resources.push(externalLink(paper.pdf, 'PDF'));
-  if (paper.code) resources.push(externalLink(paper.code, copy('Code', '代码')));
-  const extraLinks = resources.length ? `<p class="paper-resources">${resources.join(' · ')}</p>` : '';
-  const note = paper.coFirstAuthors?.length
-    ? `<p class="author-note"><sup>#</sup> ${copy('Equal contribution (co-first authors).', '共同第一作者，贡献相同。')}</p>` : '';
+  if (paper.pdf) resources.push(externalLink(paper.pdf, '[PDF]'));
+  if (paper.code) resources.push(externalLink(paper.code, copy('[code]', '[代码]')));
+  const extraLinks = resources.length ? `&nbsp;<span class="paper-resources">${resources.join(' ')}</span>` : '';
+  const byline = copy(paper.authors, paper.authorsZh, names => authors(paper, names));
   const citation = [`<cite>${copy(paper.venue, paper.venueZh)}</cite>`];
   if (paper.details) citation.push(copy(paper.details, paper.detailsZh));
   const badgeName = copy(paper.venueShort || paper.venue, paper.venueShortZh);
@@ -138,10 +137,7 @@ function renderPaper(paper) {
   return `<li class="publication"><article>
     <h4>${badge} ${externalLink(paper.url, copy(paper.title, paper.titleZh))}</h4>
     ${originalTitle}
-    <p class="pub-authors">${copy(paper.authors, paper.authorsZh, names => authors(paper, names))}</p>
-    ${note}
-    <p class="pub-venue">${citation.join(' · ')}</p>
-    ${extraLinks}
+    <p class="pub-meta"><span class="pub-authors">${byline}</span> · <span class="pub-venue">${citation.join(' · ')}</span>${extraLinks}</p>
   </article></li>`;
 }
 
@@ -149,8 +145,11 @@ function paperGroup(heading, entries, showHeading = false) {
   return `<div class="paper-group"><h3${showHeading ? '' : ' class="sr-only"'}>${heading}</h3>
     <ul class="paper-list">${entries.map(renderPaper).join('\n')}</ul></div>`;
 }
-const groups = Array.from(years, ([year, entries]) => paperGroup(year ?? copy('Undated', '年份未注明'), entries));
-if (workingPapers.length) groups.push(paperGroup(copy('Working papers', '工作论文'), workingPapers, true));
+const publicationBlocks = Array.from(years, ([year, entries]) => paperGroup(year ?? copy('Undated', '年份未注明'), entries));
+if (workingPapers.length) publicationBlocks.push(paperGroup(copy('Working papers', '工作论文'), workingPapers, true));
+if (papers.some(paper => paper.coFirstAuthors?.length)) {
+  publicationBlocks.push(`<p id="co-first-note" class="author-note"><strong>#</strong> ${copy('Equal contribution (co-first authors).', '共同第一作者，贡献相同。')}</p>`);
+}
 
 function entryText(entry, format = esc) {
   const text = copy(entry.text, entry.textZh, format);
@@ -355,7 +354,7 @@ const html = `<!doctype html>
       </details>
     </section>
     ${timeline('news')}
-    ${section('publications', groups.join('\n'))}
+    ${section('publications', publicationBlocks.join('\n'))}
     <div class="academic-record">${recordSections.map(timeline).join('\n')}</div>
     ${section('posts', posts.map(renderPost).join('\n'))}
   </main>

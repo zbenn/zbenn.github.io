@@ -167,13 +167,14 @@ html[lang="zh-CN"] .section > h2 { letter-spacing: .025em; }
 .award-badge.award { --badge-bg: var(--award-bg); }
 .award-badge.honor { --badge-bg: var(--honor-bg); }
 .award-badge.competition { --badge-bg: var(--competition-bg); }
-.pub-authors, .pub-venue, .original-title, .paper-resources, .author-note { margin-top: .13rem; font-size: .91rem; line-height: 1.47; }
+.pub-meta, .original-title { margin-top: .13rem; font-size: .91rem; line-height: 1.47; }
 .pub-authors { color: var(--text); }
 .pub-authors strong { color: var(--ink); font-weight: 675; }
-.pub-authors sup, .author-note sup { color: var(--accent); font-weight: bold; }
+.pub-authors sup, .author-note strong { color: var(--accent); font-weight: bold; }
 .pub-venue, .original-title, .author-note { color: var(--muted); }
 .pub-venue cite { font-style: italic; }
-.author-note { font-size: .83rem; }
+.paper-resources a { white-space: nowrap; }
+.author-note { margin-top: .75rem; font-size: .83rem; line-height: 1.47; }
 
 .post { padding-block: .55rem; }
 .post + .post { border-top: 1px solid var(--rule); }
