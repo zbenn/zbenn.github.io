@@ -32,6 +32,7 @@
     const selector = document.getElementById('theme');
     const title = document.querySelector('title');
     const portrait = document.querySelector('.portrait img');
+    const contactLabels = document.querySelectorAll('#contact .contact-label');
     const englishTitle = title.textContent;
     const englishAlt = portrait.alt;
     const options = Array.from(selector.options, option => ({ option, english: option.textContent }));
@@ -41,6 +42,7 @@
       const chinese = language === 'zh-CN';
       title.textContent = chinese ? title.dataset.zh : englishTitle;
       portrait.alt = chinese ? portrait.dataset.altZh : englishAlt;
+      for (const label of contactLabels) label.parentElement.title = label.innerText;
       for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.setLang === language));
       for (const { option, english } of options) option.textContent = chinese ? option.dataset.zh : english;
     }

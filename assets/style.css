@@ -36,7 +36,7 @@ button, select { font: inherit; }
 p, h1, h2, h3, h4, ul { margin: 0; }
 h1, h2, h3, h4 { color: var(--ink); }
 .wrap { width: min(52.5rem, calc(100% - 3rem)); margin-inline: auto; }
-.sr-only, .skip:not(:focus) {
+.sr-only, .skip:not(:focus), .contact-label {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip-path: inset(50%); white-space: nowrap;
 }
@@ -91,9 +91,12 @@ html[lang="zh-CN"] .name-en { font-size: 1.23rem; font-weight: 500; color: var(-
 .affiliation, .role { margin-top: .18rem; }
 .affiliation a { color: var(--text); text-decoration: none; }
 .affiliation a:hover { color: var(--accent); text-decoration: underline; }
-address { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .58rem; margin-top: .26rem; font-size: .92rem; font-style: normal; }
-address a { text-decoration: none; overflow-wrap: anywhere; }
-.contact-dot { color: var(--muted); }
+#contact { display: flex; flex-wrap: wrap; gap: .12rem; margin: .18rem 0 0 -.625rem; font-style: normal; }
+#contact a {
+  position: relative; display: grid; place-items: center; width: 2.75rem; height: 2.75rem;
+  border-radius: .35rem; color: var(--muted); text-decoration: none;
+}
+#contact a:hover, #contact a:focus-visible { color: var(--accent); background: var(--accent-soft); }
 .bio { margin-top: 1.2rem; line-height: 1.65; }
 .bio p + p { margin-top: .55rem; }
 .research { margin-top: .65rem; }
@@ -213,6 +216,10 @@ html[lang="zh-CN"] .section > h2 { letter-spacing: .025em; }
 @media print {
   :root { color-scheme: light; }
   .masthead, .skip, .footer a, .permalink, .award-filter { display: none !important; }
+  #contact { gap: .8rem; margin-inline-start: 0; }
+  #contact a { display: inline; width: auto; height: auto; font-size: .9rem; }
+  #contact svg { display: none; }
+  .contact-label { position: static; width: auto; height: auto; margin: 0; overflow: visible; clip-path: none; white-space: normal; }
   .wrap { width: 100%; }
   main.wrap { padding: 0; }
   .venue-badge, .award-badge { border: 1px solid; background: transparent; color: black; }

@@ -16,8 +16,9 @@ function url(value) {
   throw new Error(`Invalid link or asset path: ${value}`);
 }
 
-function externalLink(href, label) {
-  return `<a href="${url(href)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+function externalLink(href, label, title = '') {
+  const hint = title ? ` title="${esc(title)}"` : '';
+  return `<a href="${url(href)}" target="_blank" rel="noopener noreferrer"${hint}>${label}</a>`;
 }
 
 // A single document holds both translations. English is readable without JavaScript.
@@ -61,7 +62,7 @@ const structuredData = {
     alternateName: chineseName,
     url: site.href,
     image: photoUrl,
-    sameAs: [profile.scholarUrl],
+    sameAs: [profile.scholarUrl, profile.githubUrl].filter(Boolean),
     affiliation: { '@type': 'CollegeOrUniversity', name: university, alternateName: universityZh, url: profile.affiliationUrl }
   }
 };
@@ -246,12 +247,28 @@ function renderPost(post) {
 const bio = profile.bio.map((paragraph, index) => `<p>${copy(paragraph, profile.bioZh?.[index])}</p>`).join('\n');
 const topics = profile.research.map(item => copy(item.title, item.titleZh)).join('<span aria-hidden="true"> · </span>');
 const research = profile.research.map(item => `<li><strong>${copy(item.title, item.titleZh)}</strong> · ${copy(item.description, item.descriptionZh)}</li>`).join('\n');
+
+// Brand paths from Simple Icons (CC0). Inline icons also render in offline copies.
+const contactPaths = {
+  email: 'M3.5 4.5h17A1.5 1.5 0 0 1 22 6v.7l-10 6.5L2 6.7V6a1.5 1.5 0 0 1 1.5-1.5ZM2 8.8l9.45 6.13a1 1 0 0 0 1.1 0L22 8.8v9.2a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18Z',
+  scholar: 'M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z',
+  github: 'M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12',
+  cv: 'M5 2h9l5 5v15H5V2Zm8 2v5h5l-5-5Zm-5 8v1.5h8V12H8Zm0 4v1.5h6V16H8Z'
+};
+
+function contactLink(icon, href, en, zh) {
+  const glyph = `<svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="${contactPaths[icon]}"/></svg>`;
+  const body = `${glyph}<span class="contact-label">${copy(en, zh)}</span>`;
+  if (icon === 'email') return `<a href="mailto:${esc(href)}" title="${esc(en)}">${body}</a>`;
+  return externalLink(href, body, en);
+}
+
 const contactLinks = [
-  `<a href="mailto:${esc(profile.email)}" class="email" dir="ltr">${esc(profile.email)}</a>`,
-  externalLink(profile.scholarUrl, copy('Google Scholar', '谷歌学术'))
+  contactLink('email', profile.email, `Email ${profile.email}`, `发邮件至 ${profile.email}`),
+  contactLink('scholar', profile.scholarUrl, 'Google Scholar', '谷歌学术')
 ];
-if (profile.cvUrl) contactLinks.push(externalLink(profile.cvUrl, copy('Curriculum vitae', '个人简历')));
-if (profile.githubUrl) contactLinks.push(externalLink(profile.githubUrl, 'GitHub'));
+if (profile.githubUrl) contactLinks.push(contactLink('github', profile.githubUrl, 'GitHub'));
+if (profile.cvUrl) contactLinks.push(contactLink('cv', profile.cvUrl, 'Curriculum vitae', '个人简历'));
 
 const navLink = (id, en, zh) => `<a href="#${id}">${copy(en, zh)}</a>`;
 const primaryLinks = [
@@ -325,7 +342,7 @@ const html = `<!doctype html>
         <h1 id="name"><span lang="en" class="name-en">${esc(profile.name)}</span> <span lang="zh-CN" class="name-zh">${esc(chineseName)}</span></h1>
         ${profile.role || profile.roleZh ? `<p class="role">${copy(profile.role, profile.roleZh)}</p>` : ''}
         <p class="affiliation"><a href="${url(profile.affiliationUrl)}">${copy(university, universityZh)}</a></p>
-        <address id="contact">${contactLinks.join('<span class="contact-dot" aria-hidden="true">·</span>')}</address>
+        <address id="contact">${contactLinks.join('\n')}</address>
         </div>
         <div class="portrait"><img src="assets/portrait.webp" width="96" height="96" fetchpriority="high" alt="${esc(profile.photoAlt)}" data-alt-zh="${esc(profile.photoAltZh || profile.photoAlt)}"></div>
       </div>
