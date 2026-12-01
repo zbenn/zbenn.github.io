@@ -290,6 +290,7 @@
       "titleZh": "利用局部活动水平与时间模式重建灾后出行",
       "authors": "B. Chi, C. Li, X. Chen, Z. Cheng, X. M. Chen",
       "coFirstAuthors": ["B. Chi", "C. Li"],
+      "kind": "conference",
       "venue": "Proceedings of the 4th ACM SIGSPATIAL International Workshop on Human Mobility Prediction (HuMob)",
       "venueZh": "第四届 ACM SIGSPATIAL 人类移动预测国际研讨会（HuMob）论文集",
       "venueShort": "ACM SIGSPATIAL",

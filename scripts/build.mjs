@@ -131,7 +131,9 @@ function renderPaper(paper) {
   const citation = [`<cite>${copy(paper.venue, paper.venueZh)}</cite>`];
   if (paper.details) citation.push(copy(paper.details, paper.detailsZh));
   const badgeName = copy(paper.venueShort || paper.venue, paper.venueShortZh);
-  const badgeClass = paper.kind === 'patent' ? 'venue-badge patent-badge' : 'venue-badge';
+  const badgeClass = ['conference', 'patent'].includes(paper.kind)
+    ? `venue-badge ${paper.kind}-badge`
+    : 'venue-badge';
   const badge = `<abbr class="${badgeClass}" title="${esc(paper.venue)}">${badgeName}${paper.year ? ' ' + paper.year : ''}</abbr>`;
   return `<li class="publication"><article>
     <h4>${badge} ${externalLink(paper.url, copy(paper.title, paper.titleZh))}</h4>
