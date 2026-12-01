@@ -286,6 +286,19 @@
       "url": "https://jtgc.cbpt.cnki.net/portal/journal/portal/client/paper/b78a4266cc14a14fa2bf518dd4a292f6"
     },
     {
+      "title": "Reconstructing Post-Disaster Mobility with Local Activity Levels and Temporal Patterns",
+      "titleZh": "利用局部活动水平与时间模式重建灾后出行",
+      "authors": "B. Chi, C. Li, X. Chen, Z. Cheng, X. M. Chen",
+      "venue": "Proceedings of the 4th ACM SIGSPATIAL International Workshop on Human Mobility Prediction",
+      "venueZh": "第四届 ACM SIGSPATIAL 人类移动预测国际研讨会论文集",
+      "venueShort": "HuMob",
+      "details": "Riverside, CA, USA · pp. 13–16",
+      "detailsZh": "美国加州里弗赛德 · 第 13–16 页",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3849738.3858659",
+      "code": "https://github.com/zbenn/Humob2026_RPMLT"
+    },
+    {
       "title": "A lightweight method and system for next-location prediction using zero-shot, two-stage dynamic weighted ranking",
       "titleZh": "一种零样本双阶段动态加权排序的轻量化下一位置预测方法及系统",
       "language": "zh-CN",
