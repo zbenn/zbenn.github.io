@@ -252,6 +252,7 @@
       "venueShort": "ACM SIGSPATIAL",
       "details": "Riverside, CA, USA · pp. 13–16 · Online Dec 2026",
       "detailsZh": "美国加州里弗赛德 · 第 13–16 页 · 2026 年 12 月在线发表",
+      "publicationDate": "2026-12",
       "year": 2026,
       "url": "https://doi.org/10.1145/3849738.3858659",
       "code": "https://github.com/zbenn/Humob2026_RPMLT"
@@ -263,6 +264,7 @@
       "venue": "Transportation Research Part C: Emerging Technologies",
       "venueShort": "TR-C",
       "details": "188, 105668",
+      "publicationDate": "2026-04-02",
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=EvDI6w4AAAAJ&citation_for_view=EvDI6w4AAAAJ:2osOgNQ5qMEC&hl=en"
     },
@@ -273,6 +275,7 @@
       "venue": "Transportation Research Part A: Policy and Practice",
       "venueShort": "TR-A",
       "details": "213, 105233",
+      "publicationDate": "2026-08-27",
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=EvDI6w4AAAAJ&citation_for_view=EvDI6w4AAAAJ:qjMakFHDy7sC&hl=en"
     },
@@ -283,6 +286,7 @@
       "venue": "The Innovation Informatics",
       "venueShort": "Innov. Inform.",
       "details": "2 (1), 100020",
+      "publicationDate": "2026-01-19",
       "year": 2026,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=EvDI6w4AAAAJ&citation_for_view=EvDI6w4AAAAJ:9yKSN-GCB0IC&hl=en"
     },
@@ -297,6 +301,7 @@
       "venueShort": "JTEI",
       "details": "Published online Nov 10, 2026 (in Chinese)",
       "detailsZh": "2026 年 11 月 10 日网络发表",
+      "publicationDate": "2026-11-10",
       "year": 2026,
       "url": "https://jtgc.cbpt.cnki.net/portal/journal/portal/client/paper/b78a4266cc14a14fa2bf518dd4a292f6"
     },
@@ -311,6 +316,7 @@
       "venueShort": "Patent", "venueShortZh": "专利",
       "details": "CN121615092B · Granted Apr 17, 2026",
       "detailsZh": "CN121615092B · 2026 年 4 月 17 日授权",
+      "publicationDate": "2026-04-17",
       "year": 2026,
       "url": "https://patents.google.com/patent/CN121615092B/zh"
     },
@@ -322,6 +328,7 @@
       "venue": "IEEE Transactions on Computational Social Systems",
       "venueShort": "IEEE TCSS",
       "details": "12 (5), 2696–2712",
+      "publicationDate": "2025-01-09",
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=EvDI6w4AAAAJ&citation_for_view=EvDI6w4AAAAJ:u5HHmVD_uO8C&hl=en"
     },
@@ -333,6 +340,7 @@
       "venueZh": "Frontiers of Engineering Management（现刊名 ENGINEERING Management）",
       "venueShort": "EM",
       "details": "12 (1), 201–207",
+      "publicationDate": "2025-02-24",
       "year": 2025,
       "url": "https://doi.org/10.1007/s42524-025-4213-0"
     },
@@ -347,6 +355,7 @@
       "venueShort": "Patent", "venueShortZh": "专利",
       "details": "CN116386336B · Granted Aug 8, 2023",
       "detailsZh": "CN116386336B · 2023 年 8 月 8 日授权",
+      "publicationDate": "2023-08-08",
       "year": 2023,
       "url": "https://patents.google.com/patent/CN116386336B/zh"
     },

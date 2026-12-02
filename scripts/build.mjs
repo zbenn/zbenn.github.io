@@ -92,19 +92,39 @@ function section(id, contents = '') {
   </section>`;
 }
 
-const papers = [...profile.publications].sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
+function parseIsoDate(value) {
+  const parts = /^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(value);
+  if (!parts) return null;
+  const [, year, month, day] = parts;
+  const iso = `${year}-${month || '01'}-${day || '01'}`;
+  const date = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== iso) return null;
+  return { date, month, day };
+}
+
+const papers = profile.publications.map(paper => {
+  if (!paper.title || !paper.authors || !paper.venue || !paper.url) throw new Error('Publication has missing fields');
+  const date = paper.publicationDate;
+  if (date != null && (typeof date !== 'string' || !parseIsoDate(date))) {
+    throw new Error(`Invalid publication date for ${paper.title}: ${date}`);
+  }
+  const year = paper.year ?? (date ? Number(date.slice(0, 4)) : null);
+  if (year !== null && (!Number.isInteger(year) || year < 1900 || year > 2200)) {
+    throw new Error(`Invalid publication year for ${paper.title}`);
+  }
+  return { ...paper, year, publicationDate: date ?? String(year ?? '') };
+});
+papers.sort((a, b) => b.publicationDate.localeCompare(a.publicationDate));
+
 const years = new Map();
 const workingPapers = [];
 for (const paper of papers) {
-  if (!paper.title || !paper.authors || !paper.venue || !paper.url) throw new Error('Publication has missing fields');
-  if (paper.year !== null && (!Number.isInteger(paper.year) || paper.year < 1900 || paper.year > 2200)) {
-    throw new Error(`Invalid publication year for ${paper.title}`);
-  }
   if (paper.kind === 'working-paper') {
     workingPapers.push(paper);
   } else {
-    if (!years.has(paper.year)) years.set(paper.year, []);
-    years.get(paper.year).push(paper);
+    const year = paper.publicationDate.slice(0, 4) || null;
+    if (!years.has(year)) years.set(year, []);
+    years.get(year).push(paper);
   }
 }
 
@@ -163,13 +183,9 @@ function entryText(entry, format = esc) {
 const emphasis = new MarkdownIt('zero').enable('emphasis');
 function entryDate(value, valueZh, format = 'localized') {
   if (!value) return '';
-  const plain = `<span class="entry-date">${copy(value, valueZh)}</span>`;
-  const parts = /^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(value);
-  if (!parts) return plain;
-  const [, year, month, day] = parts;
-  const iso = `${year}-${month || '01'}-${day || '01'}`;
-  const date = new Date(`${iso}T00:00:00Z`);
-  if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== iso) return plain;
+  const parsed = parseIsoDate(value);
+  if (!parsed) return `<span class="entry-date">${copy(value, valueZh)}</span>`;
+  const { date, month, day } = parsed;
   const options = { year: 'numeric', month: month ? 'short' : undefined, day: day ? 'numeric' : undefined, timeZone: 'UTC' };
   const label = format === 'year-month'
     ? value.slice(0, 7)
