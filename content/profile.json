@@ -19,7 +19,7 @@
     "I’m Ben Chi (池奔), and my research at Zhejiang University connects generative modeling with transportation and human mobility. I’m interested in how AI can improve transportation systems and how residents choose when, where, and how to travel in daily life."
   ],
   "bioZh": [
-    "我是浙江大学的池奔（Ben Chi），研究生成式模型与交通出行的交叉问题。我关注人工智能在交通系统中的应用，也关注居民在日常生活中如何选择出行时间、目的地和交通方式。"
+    "我是池奔（Ben Chi），来自浙江大学，主要研究生成式模型与交通出行的交叉问题。我的研究方向为人工智能赋能交通运输（目前主要研究城市计算和出行行为分析和建模），对生成式模型的技术和领域应用同样感兴趣。"
   ],
   "research": [
     {"title": "Generative models", "titleZh": "生成式模型", "description": "Using large language models and generative agents to model mobility and predict people’s next stops.", "descriptionZh": "用大语言模型和生成式智能体刻画出行轨迹，预测人们的下一站。"},
@@ -30,7 +30,7 @@
     {
       "date": "2026-11-03",
       "text": "Our team placed **6th** in the HuMob Challenge 2026. We presented our study of travel after the Noto Peninsula earthquake at the 4th ACM SIGSPATIAL International Workshop on Human Mobility Prediction in Riverside, California. I was a **co-first author** (listed first).",
-      "textZh": "我们在 HuMob Challenge 2026 中获得**第六名**，并在美国加州里弗赛德举行的第四届 ACM SIGSPATIAL 人类移动预测研讨会上报告了能登半岛地震后的出行恢复研究。我是**共同第一作者，署名第一**。",
+      "textZh": "我们在 HuMob Challenge 2026 中获得**第六名**，并在美国加州里弗赛德举行的第四届 ACM SIGSPATIAL 人类移动预测研讨会上报告了能登半岛地震后的出行恢复研究。我是**共同第一作者（排一）**。",
       "url": "https://takayabe0505.github.io/humob-2026/#workshop",
       "linkText": "Rankings and program", "linkTextZh": "榜单与议程"
     },
@@ -110,7 +110,7 @@
       "text": "Traffic management intern, Hangzhou Traffic Police. I analyzed cross-river traffic for the Qianjiang Third Bridge closure and helped establish a joint training base with Zhejiang University’s Institute of Intelligent Transportation Systems (College of Civil Engineering and Architecture).",
       "textZh": "在杭州市交警支队秩序处实习，参与钱江三桥断流期间的过江交通分析，并促成杭州交警与浙江大学建筑工程学院智能交通研究所共建联合实践基地。",
       "url": "https://mp.weixin.qq.com/s/iWfFNOB0s5kmzTnN9A1sbA",
-      "linkText": "Partnership announcement", "linkTextZh": "合作报道"
+      "linkText": "News", "linkTextZh": "合作报道"
     }
   ],
   "awards": [
