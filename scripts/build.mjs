@@ -179,6 +179,10 @@ function entryText(entry, format = esc) {
   return `${text} <a class="entry-source" href="${url(entry.url)}">${label}</a>`;
 }
 
+function entryLinks(entry) {
+  return (entry.links || []).map(link => externalLink(link.url, copy(link.label, link.labelZh)));
+}
+
 // Keep news as plain text with optional emphasis. Source links live in their own field.
 const emphasis = new MarkdownIt('zero').enable('emphasis');
 function entryDate(value, valueZh, format = 'localized') {
@@ -194,9 +198,13 @@ function entryDate(value, valueZh, format = 'localized') {
 }
 
 function newsList(entries) {
-  const rows = entries.map(entry => `<li><span class="news-icon" aria-hidden="true">📰</span><div>
-    ${entryDate(entry.date)}${entryText(entry, value => emphasis.renderInline(value))}
-  </div></li>`);
+  const rows = entries.map(entry => {
+    const links = entryLinks(entry);
+    const sources = links.length ? ` <span class="entry-source">${links.join(' · ')}</span>` : '';
+    return `<li><span class="news-icon" aria-hidden="true">📰</span><div>
+      ${entryDate(entry.date)}${entryText(entry, value => emphasis.renderInline(value))}${sources}
+    </div></li>`;
+  });
   return `<ul class="news-list">${rows.join('\n')}</ul>`;
 }
 
@@ -240,9 +248,8 @@ function timeline(key) {
     const mentors = (entry.mentors || []).map(mentor =>
       `${copy(mentor.role, mentor.roleZh)} ${externalLink(mentor.url, copy(mentor.name, mentor.nameZh))}`
     );
-    const links = (entry.links || []).map(link => externalLink(link.url, copy(link.label, link.labelZh)));
     const content = entryText(entry) + (mentors.length ? ' ' + mentors.join(' · ') : '');
-    return `<li>${date}<span>${[content, ...links].join(' · ')}</span></li>`;
+    return `<li>${date}<span>${[content, ...entryLinks(entry)].join(' · ')}</span></li>`;
   });
   return section(key, `<ul class="timeline">${items.join('\n')}</ul>`);
 }
