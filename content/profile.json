@@ -28,6 +28,13 @@
   ],
   "news": [
     {
+      "date": "2026-12",
+      "text": "Our **HuMob ’26** paper on reconstructing travel flows after the Noto Peninsula earthquake is now online.",
+      "textZh": "我们关于能登半岛地震后出行流量重建的 **HuMob ’26** 论文已在线发表。",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3849738.3858659",
+      "linkText": "ACM Digital Library", "linkTextZh": "ACM 数字图书馆"
+    },
+    {
       "date": "2026-11-03",
       "text": "Our team placed **6th** in the HuMob Challenge 2026. We presented our study of travel after the Noto Peninsula earthquake at the 4th ACM SIGSPATIAL International Workshop on Human Mobility Prediction in Riverside, California. I was a **co-first author** (listed first).",
       "textZh": "我们在 HuMob Challenge 2026 中获得**第六名**，并在美国加州里弗赛德举行的第四届 ACM SIGSPATIAL 人类移动预测研讨会上报告了能登半岛地震后的出行恢复研究。我是**共同第一作者（排一）**。",
@@ -254,7 +261,7 @@
       "detailsZh": "美国加州里弗赛德 · 第 13–16 页 · 2026 年 12 月在线发表",
       "publicationDate": "2026-12",
       "year": 2026,
-      "url": "https://doi.org/10.1145/3849738.3858659",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3849738.3858659",
       "code": "https://github.com/zbenn/Humob2026_RPMLT"
     },
     {
