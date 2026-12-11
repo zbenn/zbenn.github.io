@@ -393,6 +393,21 @@ await buildPortrait(path.join(root, profile.photo), path.join(dist, 'assets'), p
 await writeFile(path.join(dist, 'index.html'), html);
 await writeFile(path.join(dist, 'sitemap.xml'), sitemap);
 if (site.pathname === '/') {
+  const oldHomepage = path.join(dist, 'chiben.github.io');
+  const redirect = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(fullName)}</title>
+  <link rel="canonical" href="${esc(site.href)}">
+  <script>location.replace('/' + location.search + location.hash);</script>
+  <meta http-equiv="refresh" content="0; url=/">
+</head>
+<body><a href="/">${esc(profile.name)}’s homepage · <span lang="zh-CN">${esc(chineseName)}的个人主页</span></a></body>
+</html>\n`;
+  await mkdir(oldHomepage, { recursive: true });
+  await writeFile(path.join(oldHomepage, 'index.html'), redirect);
   await writeFile(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${new URL('sitemap.xml', site).href}\n`);
 }
 await writeFile(path.join(dist, '.nojekyll'), '');
